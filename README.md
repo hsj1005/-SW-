@@ -12,7 +12,7 @@
 
 프로젝트 실행에 필요한 패키지들을 설치하였다. requirements.txt 에서 필요한 패키지들을 설치하고 추가적으로 pandas도 설치한다.
 
-### 4, 5.
+### 4, 5. 분류 후 결과 분석
 <img width="415" height="739" alt="jellyfish" src="https://github.com/user-attachments/assets/5f2e96e0-dc63-4328-8cb4-cb76d7a9ba75" />
 <img width="447" height="447" alt="kite" src="https://github.com/user-attachments/assets/2ff10049-1290-4547-90fb-85b641c75c0a" />
 <img width="548" height="559" alt="scorpion" src="https://github.com/user-attachments/assets/32508b55-c645-4368-b306-35beb5c33bfc" />
