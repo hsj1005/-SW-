@@ -22,6 +22,35 @@
 해파리, 연, 전갈, 바다뱀, 큰부리새(toucan) 총 5가지 사진을 이미지 분류 모델 (mobilenetv3_large_100)로 분석한다.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 결과는 다음과 같다.
 <img width="746" height="1362" alt="image" src="https://github.com/user-attachments/assets/8e7bf706-5779-4075-942c-1719813890f3" />
 <img width="1144" height="1282" alt="image" src="https://github.com/user-attachments/assets/209c12ee-be0c-4a14-94df-d5fbc40e3778" />
